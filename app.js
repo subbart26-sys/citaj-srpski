@@ -659,6 +659,69 @@ const TEXTS = [
     "source": "Учебный пересказ интервью Diplomacy & Commerce от 22.10.2026. Это не дословная копия. Это не дословная копия и не самостоятельное интервью.",
     "url": "https://www.diplomacyandcommerce.rs/there-is-no-personal-freedom-without-systemic-change/",
     "text": "U intervjuu za magazin Diplomacy & Commerce glumica i aktivistkinja Bojana Novaković govorila je o građanskom angažovanju. Njeno iskustvo povezuje život u Srbiji, Australiji i Sjedinjenim Američkim Državama. Razgovor se bavi zaštitom prirode, zajednicom i ličnom odgovornošću. Novaković objašnjava kako je aktivizam promenio njene prioritete. Zaštita zemlje, vode i hrane za nju su povezane teme. Ona govori o ljudima koji se udružuju oko zajedničkog cilja. Takve grupe često okupljaju osobe različitih političkih i društvenih stavova. Zajednički problem može da otvori prostor za saradnju. Aktivizam ipak zahteva vreme i energiju. Ponekad ljudi zbog njega odustaju od drugih mogućnosti. U razgovoru se pominje i lična cena javnog angažovanja. Kada neko javno iznese stav, može naići na kritiku. Ipak, ćutanje nije uvek rešenje. Građani mogu da prate odluke koje utiču na njihovu okolinu. Mogu da postavljaju pitanja i traže javne informacije. Mogu da učestvuju u lokalnim inicijativama. Važno je da razgovor bude zasnovan na činjenicama. Različita mišljenja ne moraju odmah da postanu sukob. Ljudi mogu da se ne slažu, a ipak da rade na istom zadatku. Intervju povezuje ličnu priču sa širim pitanjem slobode. Autorka razgovora ističe da promene u sistemu utiču na mogućnosti pojedinca. Građanska društva imaju važnu ulogu u demokratskom životu. Njihov rad može da podigne svest o problemima. Ipak, promene su dug proces. Potrebni su strpljenje, saradnja i transparentne institucije. Priča je zanimljiva jer pokazuje kako javna ličnost može da koristi svoj glas. Ona takođe otvara pitanje šta svaki građanin može da uradi u svojoj sredini. Građanski angažman može početi od jednostavne ideje. Mladi mogu organizovati akciju čišćenja parka ili prikupljanje knjiga. Mogu pomoći starijim komšijama i učestvovati u radu udruženja. Neki biraju volontiranje, a drugi pokreću javnu raspravu. Važno je da znaju svoja prava i obaveze. Škola može biti mesto gde se uči kako funkcioniše zajednica. Učenici mogu razgovarati o lokalnim problemima i predlagati rešenja. Studentske organizacije često povezuju mlade sa stručnjacima. Digitalne mreže olakšavaju pozivanje ljudi na događaje. Ipak, objava na internetu nije isto što i stvarno učešće. Potrebno je proveriti informacije pre deljenja. Potrebno je poštovati različita mišljenja. Organizatori treba jasno da objasne cilj akcije. Dobro je odrediti zadatke i odgovorne osobe. Tako se izbegava nesporazum. Volonteri treba da znaju koliko vremena se očekuje od njih. Njihov rad ne treba predstavljati kao zamenu za plaćene poslove. Udruženja mogu pomoći da se ideja pretvori u održiv projekat. Ponekad je potrebno pronaći prostor ili mali budžet. Ponekad je najvažnija podrška lokalne ustanove. Mladi kroz takav rad stiču iskustvo. Uče da planiraju, razgovaraju i rešavaju probleme. Ne mora svaki projekat odmah da uspe. Važno je analizirati šta je bilo dobro, a šta treba promeniti. Aktivno građanstvo ne znači da svi moraju imati isto mišljenje. Ono znači da ljudi mogu mirno da učestvuju u životu zajednice. Za čitaoca je važno da razlikuje potvrđene informacije od očekivanja. U tekstu se zato navode datum i izvor. Ako se plan promeni, kasnija vest može doneti nove podatke. Jedna objava ne mora da odgovori na sva pitanja. Zainteresovani građani mogu potražiti dodatna objašnjenja kod nadležnih službi. Korisno je uporediti više izvora. Naslovi su često kraći od samog sadržaja. Zato vredi pročitati ceo tekst pre nego što se donese zaključak. Novinar treba da objasni šta se dogodilo i zašto je tema važna. Čitalac može da proveri da li su navedeni konkretni podaci. Tako se razvija pažljiv odnos prema vestima. Lokalni događaji utiču na svakodnevni život stanovnika. Oni mogu otvoriti razgovor o potrebama zajednice. Neki rezultati vide se brzo, a drugi tek posle dužeg vremena. Važno je pratiti šta se dešava nakon prve najave. Javno dostupne informacije pomažu ljudima da razumeju promene u svom okruženju."
+  },
+  {
+    "title": "Ivica i Marica",
+    "ru": "Ивица и Марица — сказка братьев Гримм",
+    "level": "A1 · Детские истории",
+    "category": "children",
+    "childTopic": "Bajke i priče",
+    "source": "Tekst je prepisan sa dve dostavljene stranice časopisa. Obrazovna objava uz dozvolu autora časopisa. Ovo je transkripcija izvornog teksta.",
+    "text": "Ivica i Marica bila su deca siromašnog stolara. Živeli su u kućici sa svojim ocem i maćehom. Bili su toliko siromašni da se često dešavalo da nisu imali šta da jedu, pa je maćeha rekla ocu da odvede decu u šumu i tamo ih ostavi. Ivica i Marica su čuli razgovor svojih roditelja i bili su mnogo tužni. Onda se Ivica ušunjao napolje, otišao do potoka i sakupio bele kamenčiće. Narednog jutra uputili su se s ocem u šumu da skupljaju drva, ali je Ivica pomalo zaostajao za njima i bacao bele kamenčiće. Kada su stigli u šumu, otac im je dao po komad hleba i rekao im je da ostanu na čistini dok se ne vrati. Deca su uzalud čekala oca do duboko u noć, ali otac se nije pojavio. Marica je počela da plače, ali onda joj je Ivica rekao da ne brine i da zna način kako da se vrate kući. Kamenčići su svetlucali na mesečini, i brat i sestra su lako pronašli put do kuće. Kad ih je otac ugledao, mnogo se obradovao. Ali zla i sebična maćeha naredila mu je da ih ponovo odvede u šumu. Kada su otac i maćeha zaspali, Ivica je hteo da ode do potoka i sakupi kamenčiće, ali vrata su bila zaključana. Kada su se narednog jutra uputili u šumu, znajući šta ih čeka, Ivica je bacao mrvice hleba da bi obeležio put. Nažalost, gladne ptice pojele su mrvice hleba i deca nisu mogla da pronađu put do kuće. Deca su bila neutešna i prespavala su u šumi ispod jednog drveta. Ivica i Marica su rano ustali i počeli da lutaju šumom, sve dok nisu naišli na predivnu kućicu. Krov je bio napravljen od čokolade, a zidovi od šećera i jagoda. U bašti je bilo mnogo torti i kolača. Ivica i Marica su bili toliko gladni, pa su odlomili po mali deo od kuće i počeli da se slade. „Ovo je tako ukusno!”, rekao je Ivica svojoj sestri. Dok su se deca tako sladila, na vratima kuće pojavila se starica. Marica, preplašena, zagrlila je brata, ali starica im je umiljatim i nežnim glasom rekla: „Uđite slobodno, draga deco. Možete da jedete koliko god želite!” Starica je zapravo bila veštica koja je volela da jede decu. Ivica i Marica su ušli u kuću. Starica im je prvo spremila obilan ručak, a zatim im je namestila udoban krevet u predivnoj sobi prepunoj igračaka. Ivica i Marica su bili toliko umorni da su odmah zaspali. Čim je svanulo, deca su upala u veštičinju zamku. Odmah je prisilila Maricu da joj postane sluškinja, i zaključala Ivicu u kavez kako bi ga malo ugojila, a onda pojela. Dani su prolazili, a veštica je čekala. Jednog strašnog dana, odlučila je da je došao pravi trenutak da pojede Ivicu. Veštica je naredila Marici da uključi veliku pećnicu, u kojoj je želela da skuva sirotog dečaka. Devojčica se pretvarala da ne zna kako to da uradi, tako da se veštica približila pećnici da joj pokaže. Marica je iskoristila priliku dok joj je veštica bila okrenuta i svom snagom je gurnula u pećnicu. Oslobodila je brata, a onda su uzeli kovčežić s blagom i pobegli. Kako su se iznenadili kada su videli zlatnike! Veštica je, u stvari, bila veoma bogata, a brat i sestra su joj uzeli blago. Onda su se setili svog siromašnog oca i odlučili da odmah pronađu put do kuće. Ivica je uzviknuo: „Od danas ćemo biti bogati i nikada više nećemo biti gladni!” Hodali su i hodali, sve dok na ivici šume nisu ugledali svoju kuću. Ivica i Marica su potrčali. Provirili su kroz prozor i videli svog oca, samog i tužnog. Kada ih je otac ugledao, mnogo se obradovao. Obećao je da se više nikada neće razdvajati i živeli su bezbrižno i srećno do kraja života."
+  },
+  {
+    "title": "Novogodišnja čarolija",
+    "ru": "Новогодишнее волшебство",
+    "level": "A1–A2 · Детские истории",
+    "category": "children",
+    "childTopic": "Bajke i priče",
+    "source": "Tekst je prepisan sa dostavljene stranice časopisa. Na fotografiji se vidi deo priče; poslednja rečenica se nastavlja na stranici koja nije među dobijenim fotografijama.",
+    "text": "U jednoj snežnoj šumi živeo je veseli lisac po imenu Šumko. Imao je narandžasto, veliko krzno, velike uši i puhasti rep kojim je veselo mahao. „Stiže nam Nova godina!”, radosno je uzvikivao, skakućući kroz sneg. „Jedva čekam ukrase, lampice i ukusne medenjake. Ove godine ću biti dobar... bar dok ne stignu medenjaci.” Na grani obližnjeg drveta sedela je njegova drugarica mudra sova Nela. „Šumko, znaš li šta je najlepše u novogodišnjim praznicima?”, upitala je. „Naravno. Medenjaci”, odgovorio je lisac. „Posebno oni u obliku lisice!” Nela se nasmešila. „Znaš, Šumko, praznici su još lepši kada nekome ulepšamo dan. Sigurno u šumi ima nekoga kome je potrebna pomoć.” Šumku su se uši odmah uspravile. „Onda ću ja biti praznični pomoćnik!”, oduševljeno je uzviknuo i potrčao kroz šumu. Ubrzo je stigao do velike jelke na šumskoj čistini. Svake godine na tom mestu okupljale su se sve životinje da zajedno proslave Novu godinu. Ali ovog puta jelka je izgledala tužno: nijedna lampica nije svetlela. Iz njenih grana začuo se tihi glas: „Upomoć! Zaglavila sam se.” Šumko je prišao i ugledao malu zečicu Belu. Dok je ukrašavala jelku, uplela se u dugačke kablove s lampicama. Crvene, zelene i plave žice bile su joj obmotane oko ušiju i šapa. „Ne brini, Belo. Odmah ću ti pomoći”, rekao je Šumko. Pažljivo je otpetljavao kablove i oslobodio zečicu. „Uh, hvala ti! Već sam pomislila da ću ovde dočekati i sledeću Novu godinu. Ali, Šumko, pogledaj šta se dogodilo s lampicama. Sve su se zamrsile u jedan veliki čvor. Kako ćemo sada ukrasiti jelku?” Šumko je pokušao sam da razmrsi žice, ali mu nije polazilo za rukom. „Još malo pa ću i ja postati deo ovog čvora.” U tom trenutku doletela je sova Nela. „Kada je nešto teško za jednog, lakše je kada svi udruže snage”, rekla je. „Pozovimo prijatelje da nam pomognu.” Ubrzo su stigle veverica Sara i srna Lena. „Šta se ovde zamrsilo?”, upitala je Sara. „Nadam se da nisu moji orasi. Njih sam sakrila na tri mesta i već sam zaboravila gde.” „Ne brinite! S ovako dugim vratom, bar ja mogu da vidim gde je kraj ovom čvoru”, rekla je Lena. Životinje su se brzo dogovorile kako da razmrse lampice. Sara se popela na jelku jer je bila brza i spretna. Lena je svojim dugim vratom spuštala grane, dok su Šumko i Bela pažljivo razmrsivali žice. Nela je sve posmatrala s obližnje grane i davala im uputstva. „Polako, drugari. Jedan čvor po jedan. I pazite da ne završimo svi na jelki”, bodrila ih je. Kada bi se Sara umorila, Šumko bi joj pomogao, a Lena bi Beloj pridržala kablove kako bi ih lakše razmrsila. „Još samo ovaj čvor”, povikala je Bela. „Obećavam da više nikada neću igrati žmurke s kablovima.” Svi su se nasmejali i nastavili da rade. Ubrzo su uspeli da razmrse i poslednji čvor. „Gotovo je!”, povikala je Bela. Šumko je pritisnuo dugme na prekidaču i odjednom je cela jelka zasjala stotinama šarenih boja. Sneg oko nje zablistao je u crvenim, zelenim i zlatnim bojama. „Uspeli smo!”, radosno su povikale životinje. Šumko je pogledao svoje drugare i nasmešio se. „Sada znam šta je prava novogodišnja čarolija. Kada pomažemo jedni drugima, i najteži zadaci postaju lakši!” Nela je zadovoljno zahukala: „Tako je, Šumko! A sada je vreme za medenjake. Mislim da smo ih zaslužili.” Lisac je odmah izvadio kutiju medenjaka i podelio ih prijateljima. „Ovaj u obliku sove je moj”, rekla je Nela. „Samo se nadam da neće imati previše veliki kljun.” Zajedno su pevali, smejali se i uživali pored svetlucave jelke. Šumko je bio presrećan. Ovo je bila najlepša Nova godina jer je otkrio da je najlepše kada radost delimo s prijateljima."
+  },
+  {
+    "title": "Koale",
+    "ru": "Коалы",
+    "level": "A2 · Детские истории",
+    "category": "children",
+    "childTopic": "Priroda i životinje",
+    "source": "Tekst je prepisan sa dostavljene stranice časopisa; na pojedinim mestima kvalitet fotografije otežava čitanje sitnog teksta.",
+    "text": "Koale žive u Australiji, zemlji u kojoj ima mnogo eukaliptusovih šuma. Šumski spavači: Koale spavaju i do 18 sati dnevno. Kada su budne, sede na granama eukaliptusa i grickaju lišće. Lišće kao hrana i piće: Koale se hrane lišćem eukaliptusa i mogu da pojedu do jedan kilogram dnevno. Retko piju vodu jer većinu tečnosti dobijaju iz lišća. Zato se veruje da reč „koala” na jeziku australijskih starosedelaca znači „onaj koji ne pije”. Svaka koala ima svoj dom: Koale najčešće žive same i imaju svoja omiljena stabla eukaliptusa. Na njima provode dane, spavaju i pronalaze hranu. Male bebe u torbici: Kada se rodi, beba koala dugačka je svega dva centimetra. Slepa je i nema dlaku, pa se odmah smešta u maminu torbicu, gde raste i sisa mleko. Neobične šape: Koale imaju posebne šape sa oštrim kandžama koje im pomažu da se penju po drveću. Na prednjim šapama imaju po dva palca, pa izgleda kao da imaju šest prstiju. Tako lakše hvataju grane i drže se za njih. Poseban nos: Svaka koala ima drugačije šare na nosu. One su jedinstvene baš kao otisci prstiju kod ljudi. Koale umeju da plivaju: Iako najviše vole da provode vreme na drveću, koale su i dobri plivači. Kada treba da pređu reku, bez problema uskaču u vodu. Posebni gosti u zoološkom vrtu: Koale se retko mogu videti u zoološkim vrtovima van Australije. Potrebni su im posebni uslovi i velike količine svežeg lišća eukaliptusa, pa ih nije lako čuvati daleko od njihovog prirodnog doma."
+  },
+  {
+    "title": "Prvi sneg",
+    "ru": "Первый снег — стихотворение и загадка",
+    "level": "A1 · Детские истории",
+    "category": "children",
+    "childTopic": "Pesme i zagonetke",
+    "source": "Pesma i zagonetke prepisane su sa dve dostavljene stranice časopisa. Ime autora pesme na fotografiji nije sasvim jasno; zagonetka je potpisana imenom Rusomir Arsić.",
+    "text": "Zahladnilo odasvuda, lišće pada s trešnje, duda... Nebo mrti, čelo, lice, na jug žurno beže ptice. Pod slanom je njiva, breg... Uskoro će prvi sneg. Zagonetka 1: Od snega me prave, lonac mi na glavu stave. Šargarepa mi je nos, al’ u snegu stojim bos. (Sneško Belić) Zagonetka 2: Imam velike rogove, lako gazim kroz snegove. Deda Mrazu sanke vučem, poklone do dece dovučem. (Jelen) Zagonetka 3: U šumi sam zelena, u kući sam okićena. Na vrhu mi zvezda sja, deci radost donosim ja. (Jelka) Pesma „Prvi sneg”, Rusomir D. Arsić."
+  },
+  {
+    "title": "Čuvari",
+    "ru": "Хранители — стихотворение-загадка",
+    "level": "A1 · Детские истории",
+    "category": "children",
+    "childTopic": "Pesme i zagonetke",
+    "source": "Pesma Aleksandra Čotrića prepisana je sa dostavljene stranice časopisa.",
+    "text": "Oklop školjku čuva, mačku što je vešta; guštera brzina, a jastoga klešta. Kora čuva krušku, ljuska čuva jaje, mene čuva Žuća koji glasno laje. Aleksandar Čotrić."
+  },
+  {
+    "title": "Kako nastaje kiša?",
+    "ru": "Как появляется дождь? — домашний опыт",
+    "level": "A1–A2 · Детские истории",
+    "category": "children",
+    "childTopic": "Priroda i eksperimenti",
+    "source": "Uputstvo i objašnjenje prepisani su sa dostavljene stranice časopisa. Materijali i redosled koraka navedeni su prema originalu.",
+    "text": "Potreban materijal: pena za brijanje, velika providna tegla, voda i plava boja za hranu. Korak 1. Napuni veliku teglu vodom, tako da ostaviš malo mesta do vrha. Korak 2. Dodaj penu za brijanje preko vode i napravi sloj koji će predstavljati oblak. Korak 3. Kapaj boju polako na penu i posmatraj kako se zadržava u njoj. Korak 4. Posmatraj kako kapi boje prolaze kroz penu i padaju u vodu kao kiša. Šta se dešava? U prirodi se u oblacima nalaze sićušne kapljice vode. One se spajaju u sve veće kapi, koje na kraju postanu dovoljno teške da padaju na zemlju kao kiša. U našem eksperimentu pena predstavlja oblak, a plava boja kapljice vode. Dok kapamo boju, ona se zadržava u peni, baš kao što se kapljice vode nakupljaju u oblaku. Kada pena više ne može da zadrži kapi, one prolaze kroz nju i padaju u vodu. Tako nastaje kiša u tegli."
+  },
+  {
+    "title": "Zimske čarolije i tajne",
+    "ru": "Зимние чудеса и секреты",
+    "level": "A2 · Детские истории",
+    "category": "children",
+    "childTopic": "Priroda i eksperimenti",
+    "source": "Informativni tekst prepisan je sa dostavljene stranice časopisa.",
+    "text": "Kako nastaju ledene šare na prozoru? Kada je napolju veoma hladno, na staklu prozora mogu se pojaviti prelepe ledene šare. Vodena para iz vazduha pretvara se u sitne kristale leda koji se šire po staklu i stvaraju neobične oblike. Tako zima ukrašava naše prozore kao da ih je neko išarao četkicom. Zašto nam nos pocrveni na hladnoći? Nos je uvek otkriven, pa ga hladan vazduh brzo rashladi. Zbog toga koža na nosu može da pocrveni. Zato nam nosići zimi ponekad izgledaju kao crvene jabučice. Mogu li baloni od sapunice da se zalede? Mogu! Kada duvamo balone od sapunice napolju, dok je veoma hladno, oni mogu da se zalede. Na njima se pojavljuju sitne ledene šare, pa izgledaju kao male kristalne kugle. Zaleđeni balončići su veoma krhki. Kada ih dodirnemo ili padnu na sneg, mogu da napuknu i raspadnu se. Šta rade životinje kad padne sneg? Neke životinje, kao što su medvedi, ježevi i puhovi, zavuku se u svoja skrovišta i spavaju veliki deo zime. Laste i rode odlete u toplije krajeve, gde lakše pronalaze hranu. Koliko krakova imaju snežne pahulje? Snežne pahulje nastaju od sićušnih kristala leda. Dok nastaju u oblacima, njihovi kristali dobijaju oblik sa šest krakova koji se šire na sve strane. Najlepše je to što svaka pahulja može da ima drugačije šare i oblik. Zato je svaka posebna. Zima je vreme slavlja! Zimi slavimo Novu godinu i Božić. Tada ukrašavamo jelku, uključujemo svetlucave lampice, razmenjujemo poklone i okupljamo se s porodicom. Naši domovi su tada puni ukrasa, mirisa toplih kolača i prazničnog veselja."
   }
 ];
 
@@ -6752,6 +6815,17 @@ function subotica(){
 }
 
 
+
+function childrenStories(){
+  const items=TEXTS.filter(t=>t.category==='children');
+  const topics=[...new Set(items.map(t=>t.childTopic))];
+  const cards=topics.map(topic=>{
+    const group=items.filter(t=>t.childTopic===topic);
+    return `<div class="children-topic"><h3>${topic}</h3><div class="children-grid">${group.map(t=>{const i=TEXTS.indexOf(t),n=splitSentences(t.text).length;return `<article class="card children-card"><div class="tag">${t.level}</div><h4>${t.title}</h4><p>${t.ru}</p><p class="muted">${n} предложений · текст для чтения</p><button type="button" class="read-text" data-index="${i}">📖 Читать историю</button></article>`}).join('')}</div></div>`;
+  }).join('');
+  $('children-list').innerHTML=`<div class="card"><h2>🧸 Детские истории</h2><div class="tag">Krcko — decembar</div><p>Prvi materijali iz decembarskog izdanja dečjeg časopisa Krcko. Sadržaji su podeljeni na priče, pesme i zagonetke, prirodu i eksperimente.</p><p class="muted">Tekstovi su prepisani sa fotografija stranica. Ilustracije za sada nisu dodate, kako bi čitanje bilo preglednije. Nejasna mesta proverena su prema dostupnim fotografijama.</p><p class="rights-note">Материалы размещаются в ознакомительных и образовательных целях с разрешения автора журнала (по информации пользователя). При публикации на сайте можно дополнительно указать имя автора и название журнала.</p></div>${cards}<div class="card children-exercises"><h3>🧩 Proveri šta si zapamtio</h3><p class="muted">Izaberi odgovor. Posle klika odmah ćeš videti da li je tačan.</p><div class="child-quiz" data-answer="1"><b>1. Čime su Ivica i Marica prvo obeležili put do kuće?</b><div><button data-choice="0">Komadićima hleba</button><button data-choice="1">Belim kamenčićima</button><button data-choice="2">Lišćem</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="2"><b>2. Ko je pomogao Šumku da razmrsi girlandu?</b><div><button data-choice="0">Samo Nela</button><button data-choice="1">Samo Bela</button><button data-choice="2">Nela, Sara, Lena i Bela</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="0"><b>3. Čime se koale hrane prema tekstu?</b><div><button data-choice="0">Lišćem эвкалипта</button><button data-choice="1">Ribom</button><button data-choice="2">Orašastim plodovima</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="1"><b>4. Šta predstavlja pena u ogledu sa kišom?</b><div><button data-choice="0">Zemlju</button><button data-choice="1">Oblak</button><button data-choice="2">Sunce</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="2"><b>5. Koliko krakova obično ima kristal pahulje?</b><div><button data-choice="0">Četiri</button><button data-choice="1">Pet</button><button data-choice="2">Šest</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="0"><b>6. Koje životinje, prema tekstu, mogu da prespavaju veći deo zime?</b><div><button data-choice="0">Medvedi, ježevi i puhovi</button><button data-choice="1">Lastavice i rode</button><button data-choice="2">Lisice i veverice</button></div><p class="quiz-feedback"></p></div></div>`;
+}
+
 function suboticaNews(){
   const items=TEXTS.filter(t=>t.category==='news');
   $('news-list').innerHTML='<div class="card"><h2>📰 Новости Суботицы и Сербии</h2><p>Десять учебных адаптаций публикаций о Суботице и Сербии для чтения на сербском языке уровня A2–B1. Это учебные пересказы: факты упрощены для изучения языка, а не скопированы дословно.</p><p class="muted">Новости относятся к указанным датам публикаций; планы и проекты могут меняться.</p></div>'+items.map(t=>{const i=TEXTS.indexOf(t),n=splitSentences(t.text).length;return `<div class="card news-card"><div class="tag">${t.level}</div><h3>${t.title}</h3><p>${t.ru}</p><p class="muted">${n} предложений · адаптированный учебный пересказ</p><p class="source">${t.source}</p><div class="vocab-actions"><button type="button" class="read-text" data-index="${i}">📖 Читать на сайте</button><a class="source-link" href="${t.url}" target="_blank" rel="noopener">Исходная публикация ↗</a></div></div>`}).join('');
@@ -7162,7 +7236,7 @@ function vocab(){
 function texts(filterLevel="all"){
   // Краеведческие материалы о Суботице находятся только в разделе «Краеведение».
   // В «Текстах» показываем учебную библиотеку A1/A2 и исторические оригиналы.
-  const allLocal=TEXTS.filter(t=>!t.level.includes('Исторический') && t.category!=='subotica' && t.category!=='news');
+  const allLocal=TEXTS.filter(t=>!t.level.includes('Исторический') && t.category!=='subotica' && t.category!=='news' && t.category!=='children');
   const historical=TEXTS.filter(t=>t.level.includes('Исторический'));
   const local=filterLevel==='A1' ? allLocal.filter(t=>/^A1(?:\b|[ ·–-])/i.test(String(t.level)))
     : filterLevel==='A2B1' ? allLocal.filter(t=>/A2|B1/i.test(String(t.level)))
@@ -7264,12 +7338,13 @@ function openText(i){
   // Создаём объект текущего текста с неизменяемым внутренним индексом.
   // Именно этот ключ используется и при добавлении слова, и при показе списка.
   const t = {...TEXTS[i], __siteIndex:i};
+  const back=$('reader-back'); if(back){back.dataset.v=t.category==='children'?'children':'texts';back.textContent=t.category==='children'?'← Dečje priče':'← Nazad';}
   window.__citajCurrentText = t;
   window.__citajCurrentTextKey = `text:${i}`;
   $("title").textContent = t.title;
   $("level").textContent = `${t.level} · ${t.ru}`;
   // Не выводим техническое описание источника над учебным текстом.
-  $("source").textContent = t.level.includes('Исторический') ? t.source : '';
+  $("source").textContent = t.category==='children' ? t.source : (t.level.includes('Исторический') ? t.source : '');
   const textEl=$("text");
   // Сначала гарантированно показываем сам текст. Затем превращаем слова в
   // кликабельные элементы; если браузер встретит неожиданные данные,
@@ -8100,7 +8175,7 @@ document.addEventListener("click", event => {
     if (v === "texts") texts(nav.dataset.textFilter || "all");
     if (v === "vocab") vocab();
     if (v === "words") words();
-    if (v === "training") training(); if (v === "tenses") tenses(); if (v === "subotica") subotica(); if (v === "news") suboticaNews();
+    if (v === "training") training(); if (v === "tenses") tenses(); if (v === "subotica") subotica(); if (v === "news") suboticaNews(); if (v === "children") childrenStories();
     view(v);
     return;
   }
@@ -8115,6 +8190,17 @@ document.addEventListener("click", event => {
   // Не вызываем word() здесь повторно: второй вызов без context стирал
   // sourceText/sourceTextKey и из-за этого слово сохранялось только в
   // «Мои слова», без привязки к текущему тексту.
+
+  const quizChoice=event.target.closest('.child-quiz button[data-choice]');
+  if(quizChoice){
+    const quiz=quizChoice.closest('.child-quiz');
+    const correct=Number(quiz.dataset.answer)===Number(quizChoice.dataset.choice);
+    quiz.querySelectorAll('button').forEach(b=>{b.disabled=true;b.classList.toggle('quiz-correct',Number(b.dataset.choice)===Number(quiz.dataset.answer));});
+    const feedback=quiz.querySelector('.quiz-feedback');
+    feedback.textContent=correct?'Тачно! Одлично.':'Покушај поново у тексту — зелено је означен тачан одговор.';
+    feedback.classList.toggle('good',correct); feedback.classList.toggle('needs-review',!correct);
+    return;
+  }
 
   const removeButton = event.target.closest(".remove-word");
   if (removeButton) {

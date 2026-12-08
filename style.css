@@ -140,3 +140,6 @@ nav button{position:relative;z-index:2}
 /* v70 news list */
 .news-card .vocab-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .news-card .source-link{display:inline-block;padding:10px 14px;border:1px solid #aaa;border-radius:12px;color:inherit;text-decoration:none}
+
+/* v73 — Детские истории */
+.children-topic{margin:26px 0}.children-topic>h3{margin:18px 4px}.children-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.children-card{margin:0}.children-card h4{font-size:22px;margin:10px 0}.rights-note{border-left:3px solid #9aa8b5;padding:10px 14px;background:#f5f7f9;border-radius:8px}.children-exercises .child-quiz{padding:16px 0;border-top:1px solid #ddd}.child-quiz>div{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.child-quiz button{font-size:15px;padding:9px 12px}.child-quiz button:disabled{opacity:.72}.child-quiz button.quiz-correct{border-color:#34865a;background:#e8f5ed}.quiz-feedback{min-height:20px;margin:8px 0 0}.quiz-feedback.good{color:#237447}.quiz-feedback.needs-review{color:#8a5b16}@media(max-width:600px){.children-grid{grid-template-columns:1fr}.children-card{margin:8px 0}}
