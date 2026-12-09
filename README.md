@@ -169,7 +169,3 @@ v33: mobile-safe long-press phrase selection, punctuation outside word buttons, 
 ## v73 — Детские истории
 
 Добавлен отдельный раздел «Детские истории» с семью материалами из фотографий первого выпуска журнала. Тексты открываются в общей читалке, слова кликабельны и сохраняются в общий словарь с привязкой к материалу. Добавлены три задания на понимание прочитанного. Рассказ «Новогодишња чаролија» собран по двум страницам; дополнительно добавлены познавательные материалы о зиме и эксперименте с дождём.
-
-## v74 — Latinica i naziv izdanja časopisa
-
-U odeljku „Dečje priče“ sav srpski sadržaj iz prvog paketa stranica prebačen je na srpsku latinicu. Naziv pododeljka „Dan prvi“ zamenjen je nazivom izdanja „Krcko — decembar“. Pitanja za proveru razumevanja takođe su prebačena na srpsku latinicu. Postojeća čitaonica, klik na reči i čuvanje reči u zajednički rečnik ostaju nepromenjeni.
