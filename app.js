@@ -6914,33 +6914,12 @@ function subotica(){
 
 
 function childrenStories(){
-  const items=TEXTS.filter(t=>t.category==='children');
-  // Фиксированные списки материалов: каталог не зависит от порядка TEXTS и наличия поля magazine.
-  const journalDefinitions=[
-    {name:'Kyrska December',titles:[
-      'Ivica i Marica','Novogodišnja čarolija','Koale','Prvi sneg','Čuvari','Kako nastaje kiša?','Zimske čarolije i tajne'
-    ]},
-    {name:'Kyrska November',titles:[
-      'Zašto lift može da se podiže i spušta?','Puž i jež','Guščarica','Ljubaznost','Petao se rano budi','Ajfelova kula','Kljunar','Mačak u šetnji','Ptice i drveće: prijatelji iz prirode'
-    ]}
-  ];
-  const rendered=new Set();
-  const cards=journalDefinitions.map(journal=>{
-    const journalItems=journal.titles.map(title=>items.find(t=>t.title===title)).filter(Boolean);
-    journalItems.forEach(t=>rendered.add(t.title));
-    const missing=journal.titles.filter(title=>!journalItems.some(t=>t.title===title));
-    const topics=[...new Set(journalItems.map(t=>t.childTopic||'Ostale priče'))];
-    const topicCards=topics.map(topic=>{
-      const group=journalItems.filter(t=>(t.childTopic||'Ostale priče')===topic);
-      return `<div class="children-topic"><h4>${topic}</h4><div class="children-grid">${group.map(t=>{const i=TEXTS.indexOf(t),n=splitSentences(t.text).length;return `<article class="card children-card"><div class="tag">${t.level}</div><h4>${t.title}</h4><p>${t.ru}</p><p class="muted">${n} предложений · текст для чтения</p><button type="button" class="read-text" data-index="${i}">📖 Читать</button></article>`}).join('')}</div></div>`;
-    }).join('');
-    const warning=missing.length?`<p class="rights-note">Не удалось найти материалы: ${missing.join(', ')}.</p>`:'';
-    return `<section class="children-journal" data-magazine="${journal.name}"><div class="card"><h3>${journal.name}</h3><p class="muted">Материалы одного выпуска журнала · ${journalItems.length} из ${journal.titles.length} текстов.</p>${warning}</div>${topicCards}</section>`;
-  }).join('');
-  const unassigned=items.filter(t=>!rendered.has(t.title));
-  const unassignedHtml=unassigned.length?`<section class="children-journal"><div class="card"><h3>Другие материалы</h3><p class="rights-note">Эти тексты не потеряны: у них пока не определён выпуск журнала.</p><div class="children-grid">${unassigned.map(t=>{const i=TEXTS.indexOf(t),n=splitSentences(t.text).length;return `<article class="card children-card"><div class="tag">${t.level}</div><h4>${t.title}</h4><p>${t.ru}</p><p class="muted">${n} предложений</p><button type="button" class="read-text" data-index="${i}">📖 Читать</button></article>`}).join('')}</div></div></section>`:'';
-  const decemberQuiz=`<div class="card children-exercises"><h3>🧩 Задания по выпуску Kyrska December</h3><p class="muted">Выбери ответ. После нажатия сразу появится проверка.</p><div class="child-quiz" data-answer="1"><b>1. Чем Ивица и Марица сначала отметили дорогу домой?</b><div><button data-choice="0">Кусочками хлеба</button><button data-choice="1">Белыми камешками</button><button data-choice="2">Листьями</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="2"><b>2. Кто помог Шумку размотать гирлянду?</b><div><button data-choice="0">Только Нела</button><button data-choice="1">Только Бела</button><button data-choice="2">Нела, Сара, Лена и Бела</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="0"><b>3. Чем питаются коалы согласно тексту?</b><div><button data-choice="0">Листьями эвкалипта</button><button data-choice="1">Рыбой</button><button data-choice="2">Орехами</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="1"><b>4. Что изображает пена в опыте с дождём?</b><div><button data-choice="0">Землю</button><button data-choice="1">Облако</button><button data-choice="2">Солнце</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="2"><b>5. Сколько лучей обычно имеет кристалл снежинки в тексте?</b><div><button data-choice="0">Четыре</button><button data-choice="1">Пять</button><button data-choice="2">Шесть</button></div><p class="quiz-feedback"></p></div><div class="child-quiz" data-answer="0"><b>6. Какие животные, согласно странице, могут спать большую часть зимы?</b><div><button data-choice="0">Медведи, ежи и сони</button><button data-choice="1">Ласточки и аисты</button><button data-choice="2">Лисы и белки</button></div><p class="quiz-feedback"></p></div></div>`;
-  $('children-list').innerHTML=`<div class="card"><h2>🧸 Детские истории</h2><p>Здесь собраны отдельные выпуски детского журнала. Открой нужный выпуск, выбери текст и читай на сербском языке.</p><p class="muted">Сербские тексты представлены латиницей. Переводы и интерфейс сайта остаются на русском языке.</p><p class="muted">Всего материалов: ${items.length}. В каталоге показано: ${rendered.size+unassigned.length}.</p><p class="rights-note">Материалы добавлены с разрешения автора журнала (по информации пользователя).</p></div>${cards}${unassignedHtml}${decemberQuiz}`;
+  // Каталог уже встроен в index.html: он не зависит от успешного выполнения
+  // генератора карточек и не может исчезнуть из-за ошибки группировки.
+  const root=$('children-list');
+  if(root && root.querySelectorAll('.children-card').length===16) return;
+  // Защитный fallback: при повреждённой разметке показываем понятное сообщение.
+  if(root) root.innerHTML='<div class="card"><h2>Детские истории</h2><p class="rights-note">Не удалось загрузить карточки историй. Обновите страницу или проверьте, что index.html и app.js загружены из одной версии архива.</p></div>';
 }
 
 function suboticaNews(){
