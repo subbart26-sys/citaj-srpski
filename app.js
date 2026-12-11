@@ -6886,7 +6886,7 @@ function save(){
 }
 
 function view(id){
-  document.querySelectorAll("main section").forEach(s => s.classList.add("hide"));
+  document.querySelectorAll("main > section").forEach(s => s.classList.add("hide"));
   const section = $(id);
   if (section) section.classList.remove("hide");
   window.scrollTo(0,0);
@@ -6914,14 +6914,33 @@ function subotica(){
 
 
 function childrenStories(){
-  // Каталог уже встроен в index.html: он не зависит от успешного выполнения
-  // генератора карточек и не может исчезнуть из-за ошибки группировки.
+  // Собираем каталог непосредственно из TEXTS. Это исключает рассинхронизацию
+  // карточек, data-index и массива текстов при добавлении нового выпуска.
   const root=$('children-list');
-  if(root && root.querySelectorAll('.children-card').length===16) return;
-  // Защитный fallback: при повреждённой разметке показываем понятное сообщение.
-  if(root) root.innerHTML='<div class="card"><h2>Детские истории</h2><p class="rights-note">Не удалось загрузить карточки историй. Обновите страницу или проверьте, что index.html и app.js загружены из одной версии архива.</p></div>';
+  if(!root) return;
+  const items=TEXTS.map((t,index)=>({...t,__index:index})).filter(t=>t.category==='children');
+  const exercise=root.querySelector('.children-exercises');
+  const exerciseHtml=exercise ? exercise.outerHTML : '';
+  const magazines=[...new Set(items.map(t=>t.magazine || 'Без названия'))];
+  const intro=`<div class="card"><h2>🧸 Детские истории</h2><p>Здесь собраны отдельные выпуски детского журнала. Открой нужный выпуск, выбери текст и читай на сербском языке.</p><p class="muted">Сербские тексты представлены латиницей. Переводы и интерфейс сайта остаются на русском языке.</p><p class="muted">Всего материалов: ${items.length}. ${magazines.map(m=>`${escapeHtml(m)} — ${items.filter(t=>(t.magazine||'Без названия')===m).length} текстов`).join('; ')}.</p><p class="rights-note">Материалы добавлены с разрешения автора журнала (по информации пользователя).</p></div>`;
+  const journals=magazines.map(m=>{
+    const journalItems=items.filter(t=>(t.magazine||'Без названия')===m);
+    const topics=[...new Set(journalItems.map(t=>t.childTopic||'Ostali tekstovi'))];
+    const topicHtml=topics.map(topic=>{
+      const cards=journalItems.filter(t=>(t.childTopic||'Ostali tekstovi')===topic).map(t=>{
+        const count=splitSentences(t.text||'').length;
+        return `<article class="card children-card"><div class="tag">${escapeHtml(t.level||'Детские истории')}</div><h4>${escapeHtml(t.title)}</h4><p>${escapeHtml(t.ru||'')}</p><p class="muted">${count} предложений · текст для чтения</p><button type="button" class="read-text" data-index="${t.__index}">📖 Читать</button></article>`;
+      }).join('');
+      return `<div class="children-topic"><h4>${escapeHtml(topic)}</h4><div class="children-grid">${cards}</div></div>`;
+    }).join('');
+    return `<div class="children-journal" data-magazine="${escapeHtml(m)}"><div class="card"><h3>${escapeHtml(m)}</h3><p class="muted">Материалы одного выпуска журнала · ${journalItems.length} текстов.</p></div>${topicHtml}</div>`;
+  }).join('');
+  root.innerHTML=intro+journals+exerciseHtml;
+  const actual=root.querySelectorAll('.children-card').length;
+  if(actual!==items.length){
+    root.insertAdjacentHTML('afterbegin',`<div class="card rights-note">Внимание: в каталоге отображается ${actual} из ${items.length} материалов. Проверьте целостность базы текстов.</div>`);
+  }
 }
-
 function suboticaNews(){
   const items=TEXTS.filter(t=>t.category==='news');
   $('news-list').innerHTML='<div class="card"><h2>📰 Новости Суботицы и Сербии</h2><p>Десять учебных адаптаций публикаций о Суботице и Сербии для чтения на сербском языке уровня A2–B1. Это учебные пересказы: факты упрощены для изучения языка, а не скопированы дословно.</p><p class="muted">Новости относятся к указанным датам публикаций; планы и проекты могут меняться.</p></div>'+items.map(t=>{const i=TEXTS.indexOf(t),n=splitSentences(t.text).length;return `<div class="card news-card"><div class="tag">${t.level}</div><h3>${t.title}</h3><p>${t.ru}</p><p class="muted">${n} предложений · адаптированный учебный пересказ</p><p class="source">${t.source}</p><div class="vocab-actions"><button type="button" class="read-text" data-index="${i}">📖 Читать на сайте</button><a class="source-link" href="${t.url}" target="_blank" rel="noopener">Исходная публикация ↗</a></div></div>`}).join('');
